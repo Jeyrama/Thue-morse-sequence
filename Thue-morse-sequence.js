@@ -23,3 +23,13 @@ Ex.:
 
 
 // Solution
+
+function thueMorse(n) {
+  let morse = m => !m ? 0 : (m % 2 ? 1 - morse(m / 2 | 0) : morse(m / 2));
+  let output = '';
+  
+  for (let i = 0; i < n; i++)
+    output += morse(i);
+    
+  return output;
+}
