@@ -33,3 +33,5 @@ function thueMorse(n) {
     
   return output;
 }
+
+// or
