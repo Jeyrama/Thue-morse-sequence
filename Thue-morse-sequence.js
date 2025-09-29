@@ -35,3 +35,10 @@ function thueMorse(n) {
 }
 
 // or
+
+function thueMorse( n, r = "0" )
+{
+  while(r.length < n)
+    r+=r.replace(/./g,e=>e==="1"?"0":"1")
+  return r.slice(0,n)
+}
