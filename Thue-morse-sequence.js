@@ -20,3 +20,6 @@ Ex.:
   You don't need to test if n is valid - it will always be a positive integer.
   n will be between 1 and 10000.
 */
+
+
+// Solution
